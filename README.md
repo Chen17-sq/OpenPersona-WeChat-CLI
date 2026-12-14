@@ -1,6 +1,6 @@
 # OpenPersona WeChat CLI
 
-**Mac 独立版 0.2.0** · 只需下载一个安装包，无需另装 OpenPersona。导入自己的微信私聊后，在 Mac 上就能查原话、找约定。想用 AI 整理待办，也可以连接 **Codex、Claude Desktop、Cursor** 等本机客户端。
+**Mac 独立版 0.2.1** · 只需下载一个安装包，无需另装 OpenPersona。导入自己的微信私聊后，在 Mac 上就能查原话、找约定。想用 AI 整理待办，也可以连接 **Codex、Claude Desktop、Cursor** 等本机客户端。
 
 > **目前是邀请内测。** 想试用的话，微信私信把你的 **GitHub 用户名** 或 **个人主页链接** 发给邀请你的人。对方确认后，会给你的账号单独开通下载权限。
 >
